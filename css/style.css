@@ -1,0 +1,255 @@
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --color-primary: #ea580c;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: relative;
+  background-color: #f8f9fa;
+}
+
+.recipe-card {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid #fed7aa;
+}
+
+.recipe-image-container {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+
+.recipe-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating-badge {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  background: white;
+  border-radius: 50px;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.stats-overlay {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.recipe-content {
+  padding: 2rem;
+  max-height: 750px;
+  overflow-y: auto;
+}
+
+.badge-custom {
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.action-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 0.75rem;
+  border: none;
+  background: #fed7aa;
+  color: #ea580c;
+  transition: all 0.3s;
+}
+
+.action-btn:hover {
+  background: #fdba74;
+  transform: scale(1.05);
+}
+
+/* Custom Nav Underline Styles */
+.custom-active-link {
+  --bs-nav-underline-link-active-color: var(--color-primary);
+}
+
+.custom-tab-link {
+  --bs-nav-underline-link-active-color: var(--color-primary);
+}
+
+.nav-underline .nav-link {
+  padding: 0.75rem 1rem;
+  color: #6b7280;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.nav-underline .nav-link:hover {
+  color: #374151;
+}
+
+.nav-underline .nav-link.active {
+  color: var(--color-primary);
+}
+
+.tab-content-custom {
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.ingredient-item {
+  display: flex;
+  align-items: start;
+  margin-bottom: 0.75rem;
+}
+
+.ingredient-number {
+  width: 24px;
+  height: 24px;
+  background: #ea580c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.instruction-item {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+.instruction-number {
+  width: 48px;
+  height: 48px;
+  background: #ea580c;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+.nutrition-card {
+  background: #f9fafb;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.nutrition-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.75rem;
+}
+
+.tip-card {
+  background: #fffbeb;
+  border-left: 4px solid #fbbf24;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.gradient-btn {
+  background: linear-gradient(to right, #ea580c, #dc2626);
+  border: none;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+  transition: all 0.3s;
+}
+
+.gradient-btn:hover {
+  box-shadow: 0 6px 20px rgba(234, 88, 12, 0.4);
+  transform: translateY(-2px);
+  color: white;
+}
+
+.warning-box {
+  background: #fef2f2;
+  border-left: 4px solid #ef4444;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+/* Custom scrollbar */
+.recipe-content::-webkit-scrollbar,
+.tab-content-custom::-webkit-scrollbar {
+  width: 8px;
+}
+
+.recipe-content::-webkit-scrollbar-track,
+.tab-content-custom::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.recipe-content::-webkit-scrollbar-thumb,
+.tab-content-custom::-webkit-scrollbar-thumb {
+  background: rgba(234, 88, 12, 0.3);
+  border-radius: 20px;
+}
+
+.recipe-content::-webkit-scrollbar-thumb:hover,
+.tab-content-custom::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 88, 12, 0.5);
+}
+
+@media (min-width: 992px) {
+  .recipe-image-container {
+    height: 750px;
+  }
+}
